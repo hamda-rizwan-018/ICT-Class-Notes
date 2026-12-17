@@ -1,0 +1,6 @@
+Cybersecurity Class Notes 
+
+1. Password: A password is a seret word or code that stops other people from getting into your account.
+2. Phishing: Phishing is a trick where someone sends a fake message to steal your information.
+3. Antivirus: Antivirus is software that finds and removes harmful programs from a device.
+  
