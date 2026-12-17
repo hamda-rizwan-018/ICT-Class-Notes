@@ -1,6 +1,8 @@
 Cybersecurity Class Notes 
 
 1. Password: A password is a seret word or code that stops other people from getting into your account.
+Example: Iuse a password to unlock my email account.
 2. Phishing: Phishing is a trick where someone sends a fake message to steal your information.
+Example: Atext says i won a prize and asks me to click a link.
 3. Antivirus: Antivirus is software that finds and removes harmful programs from a device.
-  
+Example: My antivirus scans a USB drive before i open its files. 
